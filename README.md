@@ -132,13 +132,13 @@
 <p align="center"><i>Live real-time tracker of coding challenges & algorithmic problem-solving milestones.</i></p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/himanksingh22/" target="_blank">
+  <a href="https://leetcode.com/u/himank1818/" target="_blank">
     <img src="https://leetcard.jacoblin.cool/himanksingh22?theme=dark&font=Karma&border=0&radius=12" width="100%" style="max-width: 480px;" alt="LeetCode Live Stats Card" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/himanksingh22/" target="_blank">
+  <a href="https://leetcode.com/u/himank1818/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0a0a0a" alt="LeetCode Profile" />
   </a>
   &nbsp;&nbsp;
